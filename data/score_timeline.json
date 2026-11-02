@@ -1207,6 +1207,42 @@
   },
   {
     "OWNER":"Brandon Dutton",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":8,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":0,
@@ -1224,6 +1260,114 @@
     "IS_FINAL":false
   },
   {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":8,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Brandon Dutton",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
     "OWNER":"Colin Freidel",
     "TEAM":"BAL",
     "SCORE_DTTM":"2026-09-20T13:00:00.000",
@@ -2431,6 +2575,42 @@
   },
   {
     "OWNER":"Colin Freidel",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":0,
@@ -2448,6 +2628,114 @@
     "IS_FINAL":false
   },
   {
+    "OWNER":"Colin Freidel",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":8,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Colin Freidel",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
     "OWNER":"Derick Melotte",
     "TEAM":"BAL",
     "SCORE_DTTM":"2026-09-20T13:00:00.000",
@@ -3655,6 +3943,42 @@
   },
   {
     "OWNER":"Derick Melotte",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":4,
@@ -3672,6 +3996,114 @@
     "IS_FINAL":false
   },
   {
+    "OWNER":"Derick Melotte",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Derick Melotte",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
     "OWNER":"Eric Trempe",
     "TEAM":"BAL",
     "SCORE_DTTM":"2026-09-20T13:00:00.000",
@@ -4879,6 +5311,42 @@
   },
   {
     "OWNER":"Eric Trempe",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":8,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":0,
@@ -4896,6 +5364,114 @@
     "IS_FINAL":false
   },
   {
+    "OWNER":"Eric Trempe",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":8,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Eric Trempe",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
     "OWNER":"James Olson",
     "TEAM":"BAL",
     "SCORE_DTTM":"2026-09-20T13:00:00.000",
@@ -6103,6 +6679,42 @@
   },
   {
     "OWNER":"James Olson",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":0,
@@ -6120,6 +6732,114 @@
     "IS_FINAL":false
   },
   {
+    "OWNER":"James Olson",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"James Olson",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
     "OWNER":"Jesus Revilla",
     "TEAM":"BAL",
     "SCORE_DTTM":"2026-09-20T13:00:00.000",
@@ -7327,6 +8047,42 @@
   },
   {
     "OWNER":"Jesus Revilla",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":0,
@@ -7341,6 +8097,114 @@
     "SCORE":0,
     "CHUNK_START_WEEK":6,
     "CHUNK_END_WEEK":6,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":8,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jesus Revilla",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
     "IS_FINAL":false
   },
   {
@@ -8551,6 +9415,42 @@
   },
   {
     "OWNER":"Jolene Knoll",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":0,
@@ -8568,6 +9468,114 @@
     "IS_FINAL":false
   },
   {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Jolene Knoll",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
     "OWNER":"Katie Sturz",
     "TEAM":"BAL",
     "SCORE_DTTM":"2026-09-20T13:00:00.000",
@@ -9775,6 +10783,42 @@
   },
   {
     "OWNER":"Katie Sturz",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":4,
@@ -9789,6 +10833,114 @@
     "SCORE":4,
     "CHUNK_START_WEEK":6,
     "CHUNK_END_WEEK":6,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Katie Sturz",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
     "IS_FINAL":false
   },
   {
@@ -10999,6 +12151,42 @@
   },
   {
     "OWNER":"Kendall Sontag",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":8,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":0,
@@ -11016,6 +12204,114 @@
     "IS_FINAL":false
   },
   {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Kendall Sontag",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
     "OWNER":"Luis Gonzalez",
     "TEAM":"BAL",
     "SCORE_DTTM":"2026-09-20T13:00:00.000",
@@ -12223,6 +13519,42 @@
   },
   {
     "OWNER":"Luis Gonzalez",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":0,
@@ -12240,6 +13572,114 @@
     "IS_FINAL":false
   },
   {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Luis Gonzalez",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
     "OWNER":"Matthew Zeimer",
     "TEAM":"BAL",
     "SCORE_DTTM":"2026-09-20T13:00:00.000",
@@ -13447,6 +14887,42 @@
   },
   {
     "OWNER":"Matthew Zeimer",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":0,
@@ -13461,6 +14937,114 @@
     "SCORE":0,
     "CHUNK_START_WEEK":6,
     "CHUNK_END_WEEK":6,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":8,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":8,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Matthew Zeimer",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
     "IS_FINAL":false
   },
   {
@@ -14671,6 +16255,42 @@
   },
   {
     "OWNER":"Nikhil Arora",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":0,
@@ -14688,6 +16308,114 @@
     "IS_FINAL":false
   },
   {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":8,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Nikhil Arora",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
     "OWNER":"Rob Valentyne",
     "TEAM":"BAL",
     "SCORE_DTTM":"2026-09-20T13:00:00.000",
@@ -15895,6 +17623,42 @@
   },
   {
     "OWNER":"Rob Valentyne",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":0,
@@ -15912,6 +17676,114 @@
     "IS_FINAL":false
   },
   {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":8,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":8,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Rob Valentyne",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
     "OWNER":"Scott Bonfigt",
     "TEAM":"BAL",
     "SCORE_DTTM":"2026-09-20T13:00:00.000",
@@ -17119,6 +18991,42 @@
   },
   {
     "OWNER":"Scott Bonfigt",
+    "TEAM":"PIT",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":8,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"TB",
+    "SCORE_DTTM":"2026-10-25T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"DEN",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"NYG",
+    "SCORE_DTTM":"2026-10-25T16:05:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
     "TEAM":"DAL",
     "SCORE_DTTM":"2026-10-25T16:25:00.000",
     "SCORE":0,
@@ -17133,6 +19041,114 @@
     "SCORE":0,
     "CHUNK_START_WEEK":6,
     "CHUNK_END_WEEK":6,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"LA",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"LV",
+    "SCORE_DTTM":"2026-10-25T16:25:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"DAL",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"NE",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"NO",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"PHI",
+    "SCORE_DTTM":"2026-10-26T20:15:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"BAL",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"BUF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"DET",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"MIN",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":8,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"SEA",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":0,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
+    "IS_FINAL":false
+  },
+  {
+    "OWNER":"Scott Bonfigt",
+    "TEAM":"SF",
+    "SCORE_DTTM":"2026-11-01T13:00:00.000",
+    "SCORE":4,
+    "CHUNK_START_WEEK":7,
+    "CHUNK_END_WEEK":7,
     "IS_FINAL":false
   }
 ]
